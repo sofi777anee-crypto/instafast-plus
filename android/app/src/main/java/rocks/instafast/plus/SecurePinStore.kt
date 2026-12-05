@@ -42,6 +42,7 @@ class SecurePinStore(private val context: android.content.Context) {
                 .setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_NONE)
                 .setUserAuthenticationRequired(false)
                 .build()
+        )
         return generator.generateKey()
     }
 
