@@ -1,0 +1,5 @@
+<resources>
+    <color name="if_black">#000000</color>
+    <color name="if_white">#FFFFFF</color>
+    <color name="if_gray">#777777</color>
+</resources>
